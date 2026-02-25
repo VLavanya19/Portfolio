@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>V. Lavanya Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2 class="logo">V Lavanya</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle">☰</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-left">
+        <h4>Hi, my name is</h4>
+        <h1>V Lavanya</h1>
+        <h2>Full Stack Developer | Python Developer | Data Analyst</h2>
+        <p>
+    CS Engineering graduate from Mysore University with a 8.6 CGPA, building
+    secure full-stack web apps, and data dashboards.
+    I turn complex problems into clean, functional solutions — from REST APIs
+    to real-time deepfake detection.
+</p>
+
+        <div class="hero-buttons">
+            <button onclick="window.location.href='mailto:lavanya19773@gmail.com'">Hire Me</button>
+            <a href="https://github.com/VLavanya19/" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/v-lavanya-15bb2728a?/" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <img src="./Lav_image.jpeg" alt="profile">
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+    I'm a Computer Science & Design graduate passionate about writing code that
+    actually matters. With hands-on internship experience at two tech companies,
+    I've built everything from cybersecurity platforms with role-based access to
+    AI image classifiers deployed on the cloud. I work across the full stack —
+    Python, Django, Angular — and bring data to life using Power BI and Excel.
+    Currently seeking an entry-level role as a Software Developer, Data Analyst,
+    or IT Engineer where I can keep building, keep learning, and keep solving.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skill-box">
+        <p>Python</p>
+        <p>Django</p>
+        <p>HTML</p>
+        <p>CSS</p>
+        <p>Angular</p>
+        <p>Power BI</p>
+        <p>Excel</p>
+        <p>GitHub</p>
+        <p>Postman</p>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <h2>Work Experience</h2>
+
+    <div class="project-card">
+    <h3>Full Stack Developer - Intern</h3>
+    <p><b>Jupiterking Technologies</b> &nbsp;·&nbsp; Aug 2024 – Oct 2024</p>
+    <p>Built a production-grade cybersecurity application with secure login,
+    role-based access control, and real-time threat alerts. Developed REST APIs
+    using Spring Boot and wired them to a responsive Angular frontend with
+    robust data protection throughout.</p>
+</div>
+
+<div class="project-card">
+    <h3>Python Full Stack Developer - Intern</h3>
+    <p><b>Techcentrix Software Company</b> &nbsp;·&nbsp; Sep 2023 – Oct 2023</p>
+    <p>Developed web applications using HTML, CSS and Python, gaining practical
+    exposure to both frontend and backend workflows. Strengthened fundamentals
+    in full-stack development through real project delivery.</p>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+    <h3>Deepfake Detection System</h3>
+    <p><b>Python · TensorFlow · ResNet50 · Streamlit · NumPy · Pillow</b></p>
+    <p>Fine-tuned a ResNet50 deep learning model to classify images as real or
+    AI-generated with high accuracy. Built a clean Streamlit interface for
+    real-time image upload and prediction, then deployed the full system on
+    Hugging Face Spaces for public access.</p>
+</div>
+
+<div class="project-card">
+    <h3>Flight Booking System</h3>
+    <p><b>Django · Python · HTML · CSS</b></p>
+    <p>End-to-end web application featuring secure user authentication, live
+    flight search, seat booking, and a full admin panel — built with Django's
+    ORM and templating engine for a smooth, functional booking experience.</p>
+</div>
+
+<div class="project-card">
+    <h3>Blood Bank Management System</h3>
+    <p><b>PHP · MySQL · Bootstrap · Apache/XAMPP</b></p>
+    <p>Designed a database-driven platform to manage donor records and blood
+    inventory in real time. Features seamless filtering by blood group,
+    availability tracking, and an intuitive interface for hospital staff to
+    access critical data fast.</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: lavanya19773@gmail.com</p>
+    <p>Phone: +91 8217865877</p>
+</section>
+
+<script>
+const menu=document.querySelector(".menu-toggle");
+const navLinks=document.querySelector("nav ul");
+
+menu.onclick=()=> {
+    navLinks.style.display =
+    navLinks.style.display==="flex" ? "none" : "flex";
+};
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    navLinks.style.display = '';
+  }
+});
+</script>
+
+</body>
+</html>
